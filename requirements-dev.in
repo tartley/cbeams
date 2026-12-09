@@ -1,9 +1,0 @@
-# Use the 'install_requires' setting from setup.py:
--e .
-
-# Development tools:
-pylint
-pytest
-twine
-wheel
-

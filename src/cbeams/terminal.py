@@ -1,6 +1,6 @@
 import contextlib
-import sys
 import random
+import sys
 
 from blessings import Terminal
 
@@ -39,7 +39,7 @@ def center():
 def rand_coord():
     return (
         random.randint(0, terminal.height - 1),
-        random.randint(0, terminal.width - 1)
+        random.randint(0, terminal.width - 1),
     )
 
 def get_max_dimension():
