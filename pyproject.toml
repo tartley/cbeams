@@ -1,0 +1,33 @@
+[project]
+name = "cbeams"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "blessings>=1.7",
+    "docopt>=0.6.2",
+]
+
+[dependency-groups]
+dev = [
+    "pylint>=4.1.5",
+    "pytest>=9.2.0",
+    "twine>=7.0.0",
+    "wheel>=0.48.0",
+]
+
+[project.scripts]
+cbeams = "cbeams:main"
+
+[build-system]
+requires = ["uv_build>=0.13.4,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv]
+package = true
+
+[tool.uv.workspace]
+members = [
+    "cbeams",
+]

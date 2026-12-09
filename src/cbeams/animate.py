@@ -5,7 +5,8 @@ import time
 
 from . import shape, terminal
 
-class Firework():
+
+class Firework:
     '''
     A firework looks like an expanding annulus.
     (i.e. a colored circle with a hole in the middle).
@@ -54,7 +55,7 @@ class Firework():
             shape.annulus(self.y, self.x, self.inner, self.inner_last)
         ))
 
-class Generator():
+class Generator:
     '''
     Generates new Fireworks to be added into the world
     '''
